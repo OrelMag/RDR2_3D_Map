@@ -10,4 +10,4 @@ Pictograms: [game-icons.net](https://game-icons.net) by Lorc, Delapouite, Caro A
 Building positions: [femga/rdr3_discoveries](https://github.com/femga/rdr3_discoveries).
 
 Unofficial fan project, not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
-Red Dead Redemption 2 and its map are trademarks and copyright of Rockstar Games. Uses three.js (MIT) and ground textures from Poly Haven (CC0).
+Red Dead Redemption 2 and its map are trademarks and copyright of Rockstar Games. Uses three.js (MIT) and ground textures and tree models from Poly Haven (CC0).
